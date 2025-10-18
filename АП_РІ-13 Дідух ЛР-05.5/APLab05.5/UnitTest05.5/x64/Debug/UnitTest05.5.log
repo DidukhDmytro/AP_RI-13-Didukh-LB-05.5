@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  UnitTest05.5.cpp
+C:\Users\user\Desktop\політех\Зроблені роботи\АП\Лабораторні роботи\АП_РІ-13 Дідух ЛР-05.5\APLab05.5\UnitTest05.5\UnitTest05.5.cpp(30,1): warning C4715: 'Ackerman': not all control paths return a value
+     Creating library C:\Users\user\Desktop\політех\Зроблені роботи\АП\Лабораторні роботи\АП_РІ-13 Дідух ЛР-05.5\APLab05.5\x64\Debug\UnitTest05.5.lib and object C:\Users\user\Desktop\політех\Зроблені роботи\АП\Лабораторні роботи\АП_РІ-13 Дідух ЛР-05.5\APLab05.5\x64\Debug\UnitTest05.5.exp
+  UnitTest05.5.vcxproj -> C:\Users\user\Desktop\політех\Зроблені роботи\АП\Лабораторні роботи\АП_РІ-13 Дідух ЛР-05.5\APLab05.5\x64\Debug\UnitTest05.5.dll

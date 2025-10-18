@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="APLab05.5/APLab05.5.vcxproj" Id="c35ee10a-d547-4ce7-aef7-20764cf9d0fc" />
+  <Project Path="UnitTest05.5/UnitTest05.5.vcxproj" />
+</Solution>
